@@ -1,6 +1,11 @@
 <h1 align="center">
-  <img width="100%" src="./profile-banner.png" alt="Joffre (JJ) Loor · Full-stack engineer · Data engineering · Data science" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joffre-loor/joffre-loor/refs/heads/main/profile-banner.png" />
+    <img width="100%" src="./profile-banner-light.png" alt="Joffre (JJ) Loor" />
+  </picture>
 </h1>
+
+<p align="center"><strong>Full-stack engineer</strong> · Data engineering · Data science</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/joffreloor114"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
