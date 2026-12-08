@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img width="100%" src="./profile-banner.png" alt="Joffre (JJ) Loor · Software engineer" />
+  <img width="100%" src="./profile-banner.png" alt="Joffre (JJ) Loor · Full-stack engineer · Data engineering · Data science" />
 </h1>
 
 <p align="center">
@@ -21,19 +21,19 @@
   <img src="https://img.shields.io/badge/dynamic/json?style=flat-square&amp;label=YEARLY%20CONTRIBUTIONS&amp;query=%24.total.lastYear&amp;url=https%3A%2F%2Fgithub-contributions-api.jogruber.de%2Fv4%2Fjoffre-loor%3Fy%3Dlast&amp;color=31568f&amp;cacheSeconds=21600" alt="GitHub contributions over the past year" />
 </p>
 
-I’m finishing my Computer Science and Data Science degrees at Rutgers University–New Brunswick (expected December 2026). I co-founded Sibling Software, where I build and publish mobile apps.
+I’m a **full-stack software engineer** and co-founder of Sibling Software. I build mobile apps and APIs, design data pipelines, and take machine learning models from simulation to embedded hardware. I’m finishing my **Computer Science and Data Science** degrees at Rutgers University–New Brunswick (expected December 2026).
 
 ## Building Vigil
 
-Vigil helps students track courses and get notified when a seat opens. It started as a Discord bot that served 500+ students and grew into a React Native app backed by Cloudflare Workers and Supabase.
+I grew Vigil from a Discord bot that served **500+ students** into a React Native app that tracks **100,000+ course records** and runs **43,000+ availability checks a day**. I built the backend with Cloudflare Workers and Supabase so students get alerts when seats open.
 
 <a href="https://apps.apple.com/us/app/vigil-course-notifier/id6761343296"><img src="https://img.shields.io/badge/Download_on_the_App_Store-162943?style=for-the-badge&amp;logo=appstore&amp;logoColor=white" alt="Get Vigil on the App Store" /></a>
 
 ## Recent experience
 
-- **Amazon Web Services (AWS)** · Software Development Engineer Intern, summer 2026. Built backend services for monitoring CloudTrail logging costs and sending budget alerts.
-- **NorCast Media Group** · Full Stack Software Engineer Intern, 2025–2026. Built PostgreSQL pipelines for more than 2 million geolocated weather data points.
-- **AIAA Rutgers Rocket Propulsion Laboratory** · Embedded Machine Learning Engineer. Automated [300+ OpenRocket simulations](https://github.com/joffre-loor/OpenRocket-Automation) and deployed a flight-load prediction model to an Arduino.
+- **Amazon Web Services (AWS)** · Software Development Engineer Intern, summer 2026. Built **five APIs** and a backend service for monitoring CloudTrail logging costs and sending budget alerts.
+- **NorCast Media Group** · Full Stack Software Engineer Intern, 2025–2026. Designed PostgreSQL pipelines that handled **2M+ geolocated weather data points** across **50+ parameters**.
+- **AIAA Rutgers Rocket Propulsion Laboratory** · Embedded Machine Learning Engineer. Automated [300+ OpenRocket simulations](https://github.com/joffre-loor/OpenRocket-Automation) and trained a PyTorch model that predicted in-flight loads with an **R² of 0.91**. Ported the model to C and deployed it on an Arduino.
 
 ## Selected projects
 
@@ -48,9 +48,10 @@ Vigil helps students track courses and get notified when a seat opens. It starte
   <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,python,fastapi,pytorch,aws,cloudflare,postgres,supabase,docker,git,java&amp;perline=7" alt="TypeScript, React, Next.js, Node.js, Python, FastAPI, PyTorch, AWS, Cloudflare, PostgreSQL, Supabase, Docker, Git, and Java" />
 </p>
 
-- **Mobile and web** · TypeScript, React Native, Expo, React, Next.js
-- **Backend and cloud** · Python, FastAPI, AWS, Cloudflare Workers, Docker
-- **Data and machine learning** · SQL, PostgreSQL, Supabase, pandas, PyTorch
+- **Full-stack and mobile** · TypeScript, React, Next.js, React Native, Expo, FastAPI
+- **Data engineering** · Python, SQL, PostgreSQL, Supabase, DynamoDB, Athena
+- **Data science and ML** · pandas, NumPy, PyTorch
+- **Cloud and deployment** · AWS, Cloudflare Workers, Docker, CI/CD
 
 ## GitHub activity
 
