@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img width="100%" src="./profile-banner.png" alt="Joffre (JJ) Loor · Software engineer building mobile apps, cloud services, and data pipelines" />
+  <img width="100%" src="./profile-banner.png" alt="Joffre (JJ) Loor · Software engineer" />
 </h1>
 
 <p align="center">
@@ -38,7 +38,6 @@ Vigil helps students track courses and get notified when a seat opens. It starte
 ## Selected projects
 
 - **[Butter](https://devpost.com/software/butter-our-community-assisted-trash-bot)** · A campus cleanup robot prototype that responds to geotagged photos of litter.
-- **[Bankruptcy Risk Forecasting](https://github.com/joffre-loor/Bankruptcy-Risk-Forecasting)** · A reproducible Python benchmark for predicting bankruptcy risk in U.S. public companies, with evaluation on later fiscal years.
 - **[Hearo](https://github.com/joffre-loor/Hearo)** · Real-time noise filtering with a mobile dashboard for choosing which sounds to suppress.
 - **[SnapChef](https://github.com/joffre-loor/SnapChef)** · A mobile app that suggests recipes from photos of ingredients. **2nd place, HackRU Maverick Track.**
 - **[Lucid](https://devpost.com/software/hackru-24-fall-project)** · An AI tutor that turns prompts into narrated Manim animations. **1st place, HackRU Education Track.**
